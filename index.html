@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo – Estudiantes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Conecta Empleo</h1>
+    <nav aria-label="Principal">
+      <a href="index.html" class="activo">Estudiantes</a>
+      <a href="profesionales.html">Profesionales</a>
+      <a href="simple.html">Modo simple</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Oportunidades para ti</h2>
+
+    <form class="buscador" role="search">
+      <input type="search" placeholder="Buscar oportunidades…" aria-label="Buscar oportunidades">
+      <button class="btn" type="button">Buscar</button>
+    </form>
+
+    <div class="chips">
+      <button class="chip activo" data-filtro="todas">Todas</button>
+      <button class="chip" data-filtro="hibrido">Híbrido</button>
+      <button class="chip" data-filtro="remoto">Remoto</button>
+    </div>
+
+    <p class="etiqueta-ia">✦ Recomendado por IA (simulación)</p>
+
+    <section class="cards">
+      <article class="card" data-tipo="hibrido">
+        <div class="logo" aria-hidden="true">CE</div>
+        <h3>Analista junior de datos</h3>
+        <p>Lima · Híbrido · S/ 2,800</p>
+        <p class="compat">Compatibilidad 86 %</p>
+        <details>
+          <summary>¿Por qué?</summary>
+          <p>Coincide con tu carrera y con tu expectativa salarial.</p>
+        </details>
+        <button class="btn" data-postular>Postular</button>
+        <p class="mensaje" role="status"></p>
+      </article>
+
+      <article class="card" data-tipo="remoto">
+        <div class="logo" aria-hidden="true">CE</div>
+        <h3>Practicante de marketing</h3>
+        <p>Remoto · S/ 1,500</p>
+        <p class="compat">Compatibilidad 74 %</p>
+        <details>
+          <summary>¿Por qué?</summary>
+          <p>Coincide con tus cursos de marketing digital.</p>
+        </details>
+        <button class="btn" data-postular>Postular</button>
+        <p class="mensaje" role="status"></p>
+      </article>
+    </section>
+
+    <section class="estado" id="estado">
+      <h3>Mi postulación: Analista de datos</h3>
+      <ol class="pasos">
+        <li class="hecho">Enviada</li>
+        <li>En revisión</li>
+        <li>Entrevista</li>
+      </ol>
+      <p>Última actualización: hoy</p>
+    </section>
+
+    <details class="criterios">
+      <summary class="btn btn-sec">Ajustar mis criterios</summary>
+      <label>Sueldo mínimo
+        <select><option>S/ 1,500</option><option>S/ 2,500</option></select>
+      </label>
+    </details>
+  </main>
+
+  <nav class="nav-inferior" aria-label="Navegación inferior">
+    <a href="index.html" class="activo">Estudiantes</a>
+      <a href="profesionales.html">Profesionales</a>
+      <a href="simple.html">Modo simple</a>
+  </nav>
+
+  <footer>
+    <p>Conecta Empleo · Caso práctico IHC</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

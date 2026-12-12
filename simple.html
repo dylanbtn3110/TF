@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo – Modo simple</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="simple">
+
+  <header>
+    <h1>Conecta Empleo</h1>
+    <nav aria-label="Principal">
+      <a href="index.html">Estudiantes</a>
+      <a href="profesionales.html">Profesionales</a>
+      <a href="simple.html" class="activo">Modo simple</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Tu búsqueda de hoy</h2>
+
+    <p class="privacidad">Tus datos: solo tú los ves · <a href="#">Ver accesos</a></p>
+
+    <a class="grande principal" href="index.html">Buscar empleo</a>
+    <a class="grande" href="index.html#estado">Mis postulaciones</a>
+    <a class="grande" href="#">Pedir ayuda</a>
+
+    <details>
+      <summary>? ¿Qué significa «híbrida»?</summary>
+      <p>Trabajas algunos días en la oficina y otros desde casa.</p>
+    </details>
+
+    <div class="herramientas">
+      <button class="btn" id="voz">Hablar (voz)</button>
+      <button class="btn" id="mas">A+</button>
+      <button class="btn" id="menos">A−</button>
+    </div>
+    <p id="aviso-voz" role="status"></p>
+  </main>
+
+  <nav class="nav-inferior" aria-label="Navegación inferior">
+    <a href="index.html">Estudiantes</a>
+      <a href="profesionales.html">Profesionales</a>
+      <a href="simple.html" class="activo">Modo simple</a>
+  </nav>
+
+  <footer>
+    <p>Conecta Empleo · Caso práctico IHC</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+/* ===== 1. Reset ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ===== 2. Paleta 60-30-10 ===== */
+:root {
+  --dominante: #F5F8FC;   /* 60 %  Blanco hielo     -> fondos */
+  --secundario: #1B4F8C;  /* 30 %  Azul institucional -> header, footer, bordes */
+  --acento: #F28C28;      /* 10 %  Naranja energía  -> botón principal */
+  --texto: #222222;
+}
+
+/* ===== 3. Base ===== */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background: var(--dominante);
+  color: var(--texto);
+}
+
+/* ===== 4. Header y menú ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: var(--secundario);
+  color: white;
+}
+header h1 { font-size: 1.25rem; }
+header nav a {
+  margin-left: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+}
+header nav a:hover,
+header nav a.activo { background: var(--acento); color: var(--texto); }
+
+/* ===== 5. Contenido ===== */
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+h2 { font-size: 1.6rem; margin-bottom: 12px; }
+h3 { font-size: 1.15rem; margin-bottom: 6px; }
+
+/* Buscador y chips */
+.buscador { display: flex; gap: 8px; margin-bottom: 12px; }
+.buscador input {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--secundario);
+  border-radius: 999px;
+  font-size: 1rem;
+}
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.chip {
+  min-height: 44px;
+  padding: 0 20px;
+  border: 2px solid var(--secundario);
+  border-radius: 999px;
+  background: var(--dominante);
+  color: var(--texto);
+  font-size: 1rem;
+  cursor: pointer;
+}
+.chip.activo { background: var(--acento); border-color: var(--acento); font-weight: bold; }
+
+/* Etiqueta que identifica la IA */
+.etiqueta-ia {
+  display: inline-block;
+  margin: 8px 0 14px;
+  padding: 4px 14px;
+  background: #FFF2CC;
+  border: 2px solid var(--acento);
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Tarjetas de ofertas */
+.cards { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.card {
+  flex: 1 1 280px;
+  padding: 16px;
+  background: white;
+  border: 1px solid #CCCCCC;
+  border-radius: 12px;
+}
+.card p { margin-bottom: 8px; }
+.logo {
+  float: left;
+  width: 48px; height: 48px;
+  margin-right: 12px;
+  background: #D6E4F5;
+  border: 1px solid #999999;
+  color: var(--secundario);
+  font-weight: bold;
+  line-height: 48px;
+  text-align: center;
+}
+.compat {
+  display: inline-block;
+  padding: 2px 12px;
+  background: #FDE9D3;
+  border: 2px solid var(--acento);
+  border-radius: 8px;
+  font-weight: bold;
+}
+.mensaje { color: #1B6B3A; font-weight: bold; min-height: 1.5em; }
+details { margin: 8px 0 12px; }
+summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: bold; }
+
+/* Botones */
+.btn {
+  display: inline-block;
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 2px solid var(--acento);
+  border-radius: 8px;
+  background: var(--acento);
+  color: var(--texto);
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-sec { background: var(--dominante); border-color: var(--secundario); }
+.btn:disabled { background: #D9D9D9; border-color: #888888; color: #444444; cursor: not-allowed; }
+
+/* Estado de la postulación */
+.estado {
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #E3ECF7;
+  border: 2px solid var(--secundario);
+  border-radius: 12px;
+}
+.pasos { display: flex; justify-content: space-between; margin: 12px 0; list-style: none; }
+.pasos li { flex: 1; text-align: center; }
+.pasos li::before {
+  content: "";
+  display: block;
+  width: 24px; height: 24px;
+  margin: 0 auto 4px;
+  border: 2px solid var(--texto);
+  border-radius: 50%;
+  background: white;
+}
+.pasos li.hecho::before { content: "✓"; background: var(--secundario); color: white; line-height: 20px; }
+
+/* Comparador */
+table { width: 100%; margin-bottom: 16px; border-collapse: collapse; background: white; }
+th, td { padding: 10px; border: 1px solid #999999; text-align: center; }
+th { background: #D6E4F5; }
+tbody th { text-align: left; }
+
+/* Requisitos e IA */
+.panel {
+  margin-bottom: 16px;
+  padding: 16px;
+  background: white;
+  border: 2px solid var(--secundario);
+  border-radius: 12px;
+}
+.panel.ia { background: #FFF8E8; border-color: var(--acento); }
+.panel ul { list-style: none; margin: 8px 0; }
+.falta { color: #B00020; font-weight: bold; }
+progress { width: 100%; height: 14px; }
+
+/* Modo simple */
+.simple h2 { font-size: 2rem; }
+.privacidad {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #E3ECF7;
+  border: 2px solid var(--secundario);
+  border-radius: 8px;
+  font-weight: bold;
+}
+.grande {
+  display: block;
+  margin-bottom: 16px;
+  padding: 28px 16px;
+  border: 3px solid var(--texto);
+  border-radius: 16px;
+  background: var(--dominante);
+  color: var(--texto);
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+.grande.principal { background: var(--acento); }
+.herramientas { display: flex; gap: 12px; }
+.herramientas .btn { flex: 1; background: white; border-color: var(--texto); font-size: 1.25rem; }
+
+/* ===== 6. Footer ===== */
+footer {
+  margin-top: 32px;
+  padding: 16px;
+  background: var(--secundario);
+  color: white;
+  text-align: center;
+}
+
+/* ===== 7. Nav inferior (oculta en escritorio) ===== */
+.nav-inferior { display: none; }
+
+/* ===== 8. Responsive: SIEMPRE AL FINAL ===== */
+@media (max-width: 768px) {
+  header nav { display: none; }
+  main { padding: 16px 16px 88px; }
+  .cards { flex-direction: column; }
+  .nav-inferior {
+    display: flex;
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    background: var(--secundario);
+  }
+  .nav-inferior a {
+    flex: 1;
+    min-height: 56px;
+    padding: 16px 4px;
+    color: white;
+    font-size: 0.9rem;
+    text-align: center;
+    text-decoration: none;
+  }
+  .nav-inferior a.activo { background: var(--acento); color: var(--texto); font-weight: bold; }
+}

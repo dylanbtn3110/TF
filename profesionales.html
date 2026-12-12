@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo – Profesionales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Conecta Empleo</h1>
+    <nav aria-label="Principal">
+      <a href="index.html">Estudiantes</a>
+      <a href="profesionales.html" class="activo">Profesionales</a>
+      <a href="simple.html">Modo simple</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Comparar y decidir</h2>
+
+    <table>
+      <thead>
+        <tr><th></th><th>Oferta A</th><th>Oferta B</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Remuneración</th><td>S/ 3,500</td><td>S/ 3,200</td></tr>
+        <tr><th>Modalidad</th><td>Híbrido</td><td>Remoto</td></tr>
+        <tr><th>Ubicación</th><td>Lima</td><td>Remoto</td></tr>
+        <tr><th>Beneficios</th><td>Seguro, bonos</td><td>Seguro</td></tr>
+        <tr><th>Crecimiento</th><td>Alto</td><td>Medio</td></tr>
+      </tbody>
+    </table>
+
+    <section class="panel">
+      <h3>Requisitos: 5 de 6 cumplidos</h3>
+      <ul>
+        <li>✓ Bachiller en Administración</li>
+        <li>✓ 2 años de experiencia</li>
+        <li class="falta">✗ Excel avanzado (indispensable)</li>
+      </ul>
+      <progress value="5" max="6">5 de 6</progress>
+    </section>
+
+    <section class="panel ia">
+      <p class="etiqueta-ia">✦ Ruta sugerida por IA (simulación)</p>
+      <p><strong>Excel avanzado → Power BI (6 semanas)</strong></p>
+      <details>
+        <summary>¿Por qué?</summary>
+        <p>Te falta Excel avanzado, requisito indispensable de la oferta A.</p>
+      </details>
+      <details>
+        <summary>Ajustar habilidades</summary>
+        <label><input type="checkbox" id="cumple"> Ya completé Excel avanzado</label>
+      </details>
+      <a class="btn" href="#">Ver curso</a>
+    </section>
+
+    <button class="btn" id="btn-postular" disabled>Postular (falta 1 requisito)</button>
+  </main>
+
+  <nav class="nav-inferior" aria-label="Navegación inferior">
+    <a href="index.html">Estudiantes</a>
+      <a href="profesionales.html" class="activo">Profesionales</a>
+      <a href="simple.html">Modo simple</a>
+  </nav>
+
+  <footer>
+    <p>Conecta Empleo · Caso práctico IHC</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
